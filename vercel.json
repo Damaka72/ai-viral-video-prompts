@@ -9,6 +9,10 @@
     {
       "source": "/downloads/:path*",
       "destination": "/public/downloads/:path*"
+    },
+    {
+      "source": "/food/:channel(tiktok|instagram|facebook|linkedin|pinterest|youtube|email)",
+      "destination": "/food"
     }
   ]
 }
