@@ -259,11 +259,9 @@ function handleLeadSubmit(event) {
     event.preventDefault();
 
     const email = document.getElementById('leadEmail').value;
-    const firstName = document.getElementById('leadFirstName').value;
-    const lastName = document.getElementById('leadLastName').value;
 
-    if (!email || !firstName || !lastName) {
-        alert('Please fill in all fields.');
+    if (!email) {
+        alert('Please enter your email address.');
         return false;
     }
 
@@ -275,7 +273,7 @@ function handleLeadSubmit(event) {
     fetch('https://mvttihozhozigtrwqsyy.supabase.co/functions/v1/beehiiv-subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: email, first_name: firstName, last_name: lastName }),
+        body: JSON.stringify({ email: email }),
     })
     .then(function(res) { return res.json(); })
     .then(function(data) {
@@ -306,20 +304,17 @@ function handleSuccessfulSubmission() {
                 <div style="font-size: 5rem; margin-bottom: 1rem;">🎉</div>
                 <h2 style="color: #4ecdc4; font-size: 2rem; margin-bottom: 1rem;">Success!</h2>
                 <p style="font-size: 1.2rem; color: #e0e0e0; margin-bottom: 2rem;">
-                    Check your email for your <strong>50 FREE AI Video Prompts!</strong>
+                    Your 50 free prompts are ready.
                 </p>
-                <p style="color: #999; font-size: 0.9rem;">
-                    (Don't forget to check your spam folder)
-                </p>
+                <a href="/downloads/50-free-prompts.pdf" target="_blank" class="lead-popup-button" style="display: inline-block; text-decoration: none;">
+                    DOWNLOAD THE PDF
+                </a>
                 <button onclick="closeLeadPopup()" class="lead-popup-button" style="margin-top: 2rem;">
                     CLOSE
                 </button>
             </div>
         `;
     }
-
-    // Close popup after 5 seconds
-    setTimeout(closeLeadPopup, 5000);
 }
 
 // ============================================
