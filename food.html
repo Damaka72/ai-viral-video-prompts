@@ -36,8 +36,7 @@
         .note { margin-top: 0.75rem; font-size: 0.95rem; }
         .examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
         .example { display: flex; flex-direction: column; gap: 0.75rem; background: #23233d; border-radius: 12px; padding: 1rem; }
-        .example video, .clip-slot { width: 100%; aspect-ratio: 9 / 16; max-height: 420px; border-radius: 8px; background: #12121f; object-fit: cover; }
-        .clip-slot { display: grid; place-items: center; text-align: center; padding: 1rem; border: 2px dashed #45b7d1; }
+        .example video { width: 100%; aspect-ratio: 9 / 16; max-height: 420px; border-radius: 8px; background: #12121f; object-fit: cover; }
         .swap { font-size: 0.95rem; }
         .prompt { flex: 1; background: #12121f; color: #fff; padding: 0.9rem; border-radius: 8px; font-size: 0.95rem; }
         .copy { font: inherit; font-weight: 700; color: #fff; background: transparent; border: 2px solid #4ecdc4; border-radius: 8px; padding: 0.7rem; cursor: pointer; }
@@ -68,9 +67,10 @@
         <section class="wrap" id="examples">
             <h2>Try three now</h2>
             <p>These three are from the kit. Take the photo, paste the prompt with it, and judge the kit on what you get.</p>
+            <p class="note">We made each clip below with the prompt under it, in Google Flow on its free allowance, on the first try. The starting pictures were made with AI too. Yours would start from your own photo.</p>
             <div class="examples">
             <article class="example">
-                <!-- LAUNCH: add <video src="..." controls muted playsinline preload="metadata"></video> -->
+                <video src="/clips/espresso-pour.mp4" poster="/clips/espresso-pour.jpg" controls muted playsinline preload="none" aria-label="Coffee pouring into a white cup"></video>
                 <h3>Espresso pour</h3>
                 <p class="swap"><strong>Take this photo:</strong> Your cup under the machine, just before you press the button.</p>
                 <p class="prompt" id="prompt-1">Coffee starts to stream into the cup and golden crema forms. The cup stays still. Camera: slow push-in. Sound: espresso trickling, quiet café murmur.</p>
@@ -78,7 +78,7 @@
                 <p class="swap"><strong>Caption:</strong> First one of the day. What's yours: [DRINK] or [DRINK]?</p>
             </article>
             <article class="example">
-                <!-- LAUNCH: add <video src="..." controls muted playsinline preload="metadata"></video> -->
+                <video src="/clips/chocolate-drizzle.mp4" poster="/clips/chocolate-drizzle.jpg" controls muted playsinline preload="none" aria-label="Chocolate running down the side of a cake"></video>
                 <h3>Chocolate drizzle</h3>
                 <p class="swap"><strong>Take this photo:</strong> Your finished cake on a stand, at cake height.</p>
                 <p class="prompt" id="prompt-2">Glossy chocolate runs slowly over the edge and down one side. The cake keeps its shape. Camera: slow push-in. Sound: a thick, quiet pour.</p>
@@ -86,7 +86,7 @@
                 <p class="swap"><strong>Caption:</strong> Which would you pick: chocolate drip or [YOUR OPTION]?</p>
             </article>
             <article class="example">
-                <!-- LAUNCH: add <video src="..." controls muted playsinline preload="metadata"></video> -->
+                <video src="/clips/candle-lighting.mp4" poster="/clips/candle-lighting.jpg" controls muted playsinline preload="none" aria-label="A candle flame growing in a dim room"></video>
                 <h3>Candle lighting</h3>
                 <p class="swap"><strong>Take this photo:</strong> Your candle, unlit or just lit, in a dim room.</p>
                 <p class="prompt" id="prompt-3">The flame grows and steadies, and the room glows warmer. The jar and label do not change. Camera: slow push-in. Sound: a match strike.</p>
